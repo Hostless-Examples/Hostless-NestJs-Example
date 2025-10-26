@@ -27,4 +27,3 @@ An example project is hosted on [https://hostless-nestjs-example.hostless.app/](
 
 #### Note
 - You may need to increase the memory of the app in the settings page. NestJS app may not run with 128MB memory allocated to it.
-
